@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cursor Test</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+      color: #e8e8e8;
+    }
+    .card {
+      text-align: center;
+      padding: 3rem 2.5rem;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.06);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+      max-width: 420px;
+    }
+    h1 {
+      font-size: 1.75rem;
+      margin-bottom: 0.75rem;
+      background: linear-gradient(90deg, #e94560, #ff6b6b);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    p { line-height: 1.6; opacity: 0.85; margin-bottom: 1.5rem; }
+    .badge {
+      display: inline-block;
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      background: rgba(233, 69, 96, 0.2);
+      color: #ff8a9b;
+      border: 1px solid rgba(233, 69, 96, 0.35);
+    }
+    time { display: block; margin-top: 1.25rem; font-size: 0.8rem; opacity: 0.5; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>Hello, Cursor!</h1>
+    <p>这是由 Cursor 助手创建并推送到 GitHub 的测试页面。</p>
+    <span class="badge">Cursor_Test</span>
+    <time id="date"></time>
+  </main>
+  <script>
+    document.getElementById("date").textContent =
+      "创建于 " + new Date().toLocaleString("zh-CN");
+  </script>
+</body>
+</html>
